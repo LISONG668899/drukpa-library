@@ -36,19 +36,15 @@ body:has(.VPLocalSearchBox) .dk-float { visibility: hidden; }
 @media print { .dk-float { display: none; } }
 
 /* 全站统一页脚 copyright：固定在屏幕最下方，滑动时不动 */
-:root { --dk-foot-h: 46px; }
+:root { --dk-foot-h: 78px; }
 .site-footer {
   position: fixed;
   left: 0;
   right: 0;
   bottom: 0;
   z-index: 15;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
   height: calc(var(--dk-foot-h) + env(safe-area-inset-bottom, 0px));
-  padding: 0 20px env(safe-area-inset-bottom, 0px);
+  padding: 10px 20px calc(10px + env(safe-area-inset-bottom, 0px));
   box-sizing: border-box;
   border-top: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg);
@@ -61,9 +57,10 @@ body:has(.VPLocalSearchBox) .dk-float { visibility: hidden; }
   .VPSidebar { padding-bottom: calc(var(--dk-foot-h) + 24px) !important; }
 }
 .site-footer-icon {
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   display: block;
+  margin: 0 auto 6px;
   opacity: .85;
 }
 .site-footer-text {
