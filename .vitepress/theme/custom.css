@@ -30,7 +30,7 @@ html.dark .dk-float:hover { color: #d49a74; }
   .dk-back { left: 30px; }
   .dk-top { right: 30px; }
 }
-body:has(.VPLocalSearchBox) .dk-float { visibility: hidden; }
+body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) .dk-float { visibility: hidden; }
 .dk-fade-enter-active, .dk-fade-leave-active { transition: opacity .25s; }
 .dk-fade-enter-from, .dk-fade-leave-to { opacity: 0; }
 @media print { .dk-float { display: none; } }
@@ -721,3 +721,10 @@ body:has(.VPLocalSearchBox) .dk-float { visibility: hidden; }
 .st-toggle:hover { border-color: #b06a43; }
 .st-toggle .st-sep { color: var(--vp-c-divider); font-weight: 400; }
 .st-toggle .active { color: #b06a43; }
+
+/* 手机、平板上顶部导航栏（标志、站名、搜索、简繁、菜单）也固定不动，
+   其下的“Menu / Return to top”一栏紧贴在它下面（电脑上 VitePress 本来就固定） */
+@media (max-width: 959px) {
+  .VPNav { position: sticky !important; top: 0; z-index: var(--vp-z-index-nav); background: var(--vp-c-bg); }
+  .VPLocalNav { top: var(--vp-nav-height) !important; }
+}
