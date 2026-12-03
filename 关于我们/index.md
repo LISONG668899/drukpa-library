@@ -43,7 +43,6 @@ layout: page
 .about-contact {
   margin-top: 32px;
   padding-top: 24px;
-  border-top: 1px solid var(--vp-c-divider);
   text-align: center;
   font-size: 15px;
   line-height: 1.9;
