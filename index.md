@@ -5,9 +5,9 @@ title: 首页
 
 <div class="dz-home">
 
-  <img class="dz-emblem" src="/emblem.webp" alt="ཡོངས་རྫོགས་བསྟན་པའི་དཔལ་ལྡན་འབྲུག་པ།" width="720" height="601">
   <div class="dz-zang">དཔལ་འབྲུག་པའི་དམ་ཆོས་ཟ་མ་ཏོག</div>
   <h1 class="dz-title">竹巴噶举妙法宝箧</h1>
+  <img class="dz-emblem" src="/emblem.webp" alt="ཡོངས་རྫོགས་བསྟན་པའི་དཔལ་ལྡན་འབྲུག་པ།" width="288" height="240">
 
   <a class="dz-card" href="/祖师简介/">
     <span class="dz-card-tib">བླ་མ་གོང་མའི་རྣམ་ཐར</span>
@@ -62,10 +62,9 @@ title: 首页
 }
 .dz-emblem {
   display: block;
-  width: 400px;
-  max-width: 88%;
+  width: 72px;
   height: auto;
-  margin: 0 auto 22px;
+  margin: -18px auto 26px;
 }
 .dz-zang {
   text-align: center;
@@ -140,6 +139,7 @@ title: 首页
   .dz-home { padding: 28px 16px 48px; }
   .dz-zang { font-size: 13px; }
   .dz-title { font-size: 26px; margin-bottom: 32px; }
+  .dz-emblem { width: 64px; margin: -14px auto 22px; }
   .dz-card { font-size: 17px; padding: 16px 18px; border-radius: 14px; }
   .dz-card-tib { font-size: 12px; }
   .dz-card-zh { font-size: 17px; }
