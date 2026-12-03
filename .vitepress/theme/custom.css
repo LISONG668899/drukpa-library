@@ -3,7 +3,7 @@
 .dk-float {
   position: fixed;
   z-index: 200;
-  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(var(--dk-foot-h) + 14px + env(safe-area-inset-bottom, 0px));
   display: grid;
   place-items: center;
   width: 44px;
@@ -26,7 +26,7 @@ html.dark .dk-float:hover { color: #d49a74; }
 .dk-back { left: calc(16px + env(safe-area-inset-left, 0px)); }
 .dk-top { right: calc(16px + env(safe-area-inset-right, 0px)); }
 @media (min-width: 960px) {
-  .dk-float { bottom: 30px; }
+  .dk-float { bottom: calc(var(--dk-foot-h) + 20px); }
   .dk-back { left: 30px; }
   .dk-top { right: 30px; }
 }
@@ -35,18 +35,35 @@ body:has(.VPLocalSearchBox) .dk-float { visibility: hidden; }
 .dk-fade-enter-from, .dk-fade-leave-to { opacity: 0; }
 @media print { .dk-float { display: none; } }
 
-/* 全站统一页脚 copyright */
+/* 全站统一页脚 copyright：固定在屏幕最下方，滑动时不动 */
+:root { --dk-foot-h: 46px; }
 .site-footer {
-  margin-top: 64px;
-  padding: 28px 20px 44px;
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: calc(var(--dk-foot-h) + env(safe-area-inset-bottom, 0px));
+  padding: 0 20px env(safe-area-inset-bottom, 0px);
+  box-sizing: border-box;
   border-top: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
   text-align: center;
 }
+.Layout { padding-bottom: calc(var(--dk-foot-h) + env(safe-area-inset-bottom, 0px)); }
+/* 电脑上压在左侧目录栏之上，横贯整个屏幕；左侧目录栏底部留出页脚的高度 */
+@media (min-width: 960px) {
+  .site-footer { z-index: calc(var(--vp-z-index-sidebar) + 1); }
+  .VPSidebar { padding-bottom: calc(var(--dk-foot-h) + 24px) !important; }
+}
 .site-footer-icon {
-  width: 32px;
-  height: 32px;
-  display: inline-block;
-  margin-bottom: 8px;
+  width: 24px;
+  height: 24px;
+  display: block;
   opacity: .85;
 }
 .site-footer-text {
