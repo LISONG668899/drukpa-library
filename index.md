@@ -5,6 +5,7 @@ title: 首页
 
 <div class="dz-home">
 
+  <img class="dz-emblem" src="/emblem.webp" alt="ཡོངས་རྫོགས་བསྟན་པའི་དཔལ་ལྡན་འབྲུག་པ།" width="720" height="601">
   <div class="dz-zang">དཔལ་འབྲུག་པའི་དམ་ཆོས་ཟ་མ་ཏོག</div>
   <h1 class="dz-title">竹巴噶举妙法宝箧</h1>
 
@@ -58,6 +59,13 @@ title: 首页
   max-width: 760px;
   margin: 0 auto;
   padding: 40px 20px 64px;
+}
+.dz-emblem {
+  display: block;
+  width: 400px;
+  max-width: 88%;
+  height: auto;
+  margin: 0 auto 22px;
 }
 .dz-zang {
   text-align: center;

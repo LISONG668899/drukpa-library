@@ -531,22 +531,7 @@ function onMouseMove(e: MouseEvent) {
           @pointerup="onSearchBarClick($event)"
           @submit.prevent="submitSearch"
         >
-          <label
-            :title="buttonText"
-            id="localsearch-label"
-            for="localsearch-input"
-          >
-            <span aria-hidden="true" class="vpi-search search-icon local-search-icon" />
-          </label>
-          <div class="search-actions before">
-            <button
-              class="back-button"
-              :title="translate('modal.backButtonTitle')"
-              @click="$emit('close')"
-            >
-              <span class="vpi-arrow-left local-search-icon" />
-            </button>
-          </div>
+          <label id="localsearch-label" for="localsearch-input" class="sr-only">{{ buttonText }}</label>
           <input
             ref="searchInput"
             v-model="filterText"
@@ -561,14 +546,13 @@ function onMouseMove(e: MouseEvent) {
             id="localsearch-input"
             enterkeyhint="search"
             maxlength="64"
-            placeholder="输入关键词"
             spellcheck="false"
             type="search"
           />
           <div class="search-actions">
-            <button class="submit-button" type="submit">{{ submitLabel }}</button>
-
-
+            <button class="submit-button" type="submit" :title="submitLabel" :aria-label="submitLabel">
+              <svg viewBox="0 0 24 24" width="21" height="21" fill="none" aria-hidden="true"><circle cx="10.6" cy="10.6" r="6.25" stroke="currentColor" stroke-width="1.8"/><path d="M15.15 15.15 21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
             <button
               class="clear-button"
               type="reset"
@@ -576,7 +560,7 @@ function onMouseMove(e: MouseEvent) {
               :title="translate('modal.resetButtonTitle')"
               @click="resetSearch"
             >
-              <span class="vpi-delete local-search-icon" />
+              <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </button>
           </div>
         </form>
@@ -672,6 +656,10 @@ function onMouseMove(e: MouseEvent) {
   </Teleport>
 </template>
 
+<style>
+html.dark .VPLocalSearchBox { --dk-accent: #d49a74; --dk-hover: rgba(212, 154, 116, .12); }
+</style>
+
 <style scoped>
 .VPLocalSearchBox {
   /* 【竹巴定制】网站主色 */
@@ -681,6 +669,8 @@ function onMouseMove(e: MouseEvent) {
   --vp-local-search-highlight-bg: #b06a43;
   --vp-local-search-highlight-text: #fff;
   --vp-local-search-result-selected-border: #b06a43;
+  --dk-accent: #b06a43;
+  --dk-hover: rgba(176, 106, 67, .1);
   position: fixed;
   z-index: 100;
   inset: 0;
@@ -702,7 +692,10 @@ function onMouseMove(e: MouseEvent) {
   display: flex;
   flex-direction: column;
   gap: 16px;
-  background: var(--vp-local-search-bg);
+  /* 跟随浅色/深色模式：与页面同底色 */
+  background: var(--vp-c-bg);
+  border: 1px solid var(--vp-c-divider);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .18);
   width: min(100vw - 60px, 900px);
   height: min-content;
   max-height: min(100vh - 128px, 900px);
@@ -723,10 +716,11 @@ function onMouseMove(e: MouseEvent) {
 
 .search-bar {
   border: 1px solid var(--vp-c-divider);
-  border-radius: 4px;
+  border-radius: 6px;
   display: flex;
   align-items: center;
-  padding: 0 12px;
+  height: 48px;
+  padding: 0 4px 0 8px;
   cursor: text;
 }
 
@@ -760,27 +754,24 @@ function onMouseMove(e: MouseEvent) {
   }
 }
 
-/* 【竹巴定制】“搜索”按钮 */
+/* 【竹巴定制】右侧只留“搜索”“清除”两个图标按钮，颜色随网站主色 */
 .search-actions button.submit-button,
-.search-actions button.submit-button:hover {
-  padding: 0 14px;
-  color: #fff !important;
+.search-actions button.clear-button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border-radius: 6px;
 }
-
-.submit-button {
-  flex-shrink: 0;
-  margin: 4px 4px 4px 0;
-  height: 32px;
-  border-radius: 4px;
-  background: var(--vp-c-brand-1);
-  font-size: 14px;
-  line-height: 32px;
-  white-space: nowrap;
+.search-actions button.submit-button { color: var(--dk-accent); }
+.search-actions button.clear-button { color: var(--vp-c-text-2); }
+.search-actions button.submit-button:hover,
+.search-actions button.clear-button:not([disabled]):hover {
+  background: var(--dk-hover);
+  color: var(--dk-accent);
 }
-
-.submit-button:hover {
-  background: var(--vp-c-brand-2);
-}
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* 【竹巴定制】隐藏浏览器自带的“×”，避免与右侧清除键重复 */
 .search-input::-webkit-search-cancel-button {
@@ -808,12 +799,6 @@ function onMouseMove(e: MouseEvent) {
 @media (any-pointer: coarse) {
   .search-actions {
     gap: 8px;
-  }
-}
-
-@media (min-width: 769px) {
-  .search-actions.before {
-    display: none;
   }
 }
 

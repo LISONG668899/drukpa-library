@@ -1,30 +1,39 @@
 /* 悬浮回主页按钮 */
-.back-to-home {
+/* 左下角“返回”、右下角“返回顶部”：半透明圆按钮，随浅色/深色模式 */
+.dk-float {
   position: fixed;
-  right: 24px;
-  bottom: 24px;
   z-index: 200;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 10px 16px 10px 14px;
-  background: var(--vp-c-bg-elv);
-  color: var(--vp-c-text-1) !important;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 999px;
-  font-size: 14px;
-  font-weight: 600;
-  text-decoration: none !important;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, .14);
-  transition: transform .18s ease, box-shadow .2s ease, border-color .2s ease, color .2s ease;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--vp-c-divider) 60%, transparent);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--vp-c-bg-elv) 55%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: rgba(176, 106, 67, .8);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, .06);
+  cursor: pointer;
+  transition: background .2s, color .2s, opacity .25s;
 }
-.back-to-home:hover {
-  transform: translateY(-2px);
-  border-color: #b06a43;
-  color: #b06a43 !important;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, .18);
+html.dark .dk-float { color: rgba(212, 154, 116, .8); }
+.dk-float:hover { background: color-mix(in srgb, var(--vp-c-bg-elv) 85%, transparent); color: #b06a43; }
+html.dark .dk-float:hover { color: #d49a74; }
+.dk-float svg { display: block; }
+.dk-back { left: calc(16px + env(safe-area-inset-left, 0px)); }
+.dk-top { right: calc(16px + env(safe-area-inset-right, 0px)); }
+@media (min-width: 960px) {
+  .dk-float { bottom: 30px; }
+  .dk-back { left: 30px; }
+  .dk-top { right: 30px; }
 }
-.back-to-home svg { display: block; }
+body:has(.VPLocalSearchBox) .dk-float { visibility: hidden; }
+.dk-fade-enter-active, .dk-fade-leave-active { transition: opacity .25s; }
+.dk-fade-enter-from, .dk-fade-leave-to { opacity: 0; }
+@media print { .dk-float { display: none; } }
 
 /* 全站统一页脚 copyright */
 .site-footer {
@@ -46,14 +55,6 @@
   letter-spacing: 1px;
 }
 
-@media (max-width: 640px) {
-  .back-to-home {
-    right: 16px;
-    bottom: 16px;
-    padding: 10px;
-  }
-  .back-to-home-text { display: none; }
-}
 
 
 /* ============================================================
@@ -263,10 +264,10 @@
 /* ============================================================
    全站导航栏 · logo 与站名放大（VitePress 默认 24px/16px 偏小）
    ============================================================ */
-.VPNavBarTitle .VPImage.logo{height:34px !important;width:34px !important;}
+.VPNavBarTitle .VPImage.logo{height:42px !important;width:auto !important;}
 .VPNavBarTitle .title{font-size:18px !important;font-weight:700 !important;letter-spacing:.5px;}
 @media (max-width:640px){
-  .VPNavBarTitle .VPImage.logo{height:28px !important;width:28px !important;}
+  .VPNavBarTitle .VPImage.logo{height:36px !important;width:auto !important;}
   .VPNavBarTitle .title{font-size:16px !important;}
 }
 
