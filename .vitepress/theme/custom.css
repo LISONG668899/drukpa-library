@@ -728,3 +728,25 @@ body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) .dk-float { visibilit
   .VPNav { position: sticky !important; top: 0; z-index: var(--vp-z-index-nav); background: var(--vp-c-bg); }
   .VPLocalNav { top: var(--vp-nav-height) !important; }
 }
+
+/* ===== 手机、平板：顶栏“主页”图标 + 第二栏正中的“搜索”按钮（MobileNav.vue）===== */
+.dk-home, .dk-msearch { display: none; }
+@media (max-width: 959px) {
+  .VPNavBarSearch { display: none !important; }            /* 顶栏不再放搜索图标（按钮仍在，供下面的“搜索”调用） */
+  .dk-home {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; margin-right: 2px; border-radius: 8px;
+    color: var(--vp-c-text-1); transition: color .2s ease, background-color .2s ease;
+  }
+  .dk-home:hover { color: #b06a43; background: var(--vp-c-default-soft); }
+  .VPLocalNav .container { position: relative; }
+  .dk-msearch {
+    display: inline-flex; align-items: center; gap: 6px;
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+    height: 32px; padding: 0 16px; border: 1px solid var(--vp-c-divider); border-radius: 16px;
+    background: var(--vp-c-bg-soft); color: var(--vp-c-text-2);
+    font-size: 14px; font-weight: 500; line-height: 1; white-space: nowrap; cursor: pointer;
+    transition: border-color .2s ease, color .2s ease;
+  }
+  .dk-msearch:hover { border-color: #b06a43; color: #b06a43; }
+}

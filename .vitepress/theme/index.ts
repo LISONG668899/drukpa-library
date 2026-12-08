@@ -3,6 +3,7 @@ import { h } from 'vue'
 import { withBase } from 'vitepress'
 import BackToHome from './BackToHome.vue'
 import ChineseConvert from './ChineseConvert.vue'
+import MobileNav from './MobileNav.vue'
 import './custom.css'
 
 export default {
@@ -10,9 +11,12 @@ export default {
   Layout() {
     return h(DefaultTheme.Layout, null, {
       // 简/繁切换按钮：顶部导航栏右侧（参考藏汉佛教精华）
+      // 手机、平板：顶栏原搜索图标处换成“主页”图标；搜索挪到下一栏正中（MobileNav.vue）
+      'nav-bar-content-before': () => h(MobileNav, { part: 'home' }),
       'nav-bar-content-after': () => h(ChineseConvert),
       'layout-bottom': () => [
         h(BackToHome),
+        h(MobileNav, { part: 'search' }),
         h('footer', { class: 'site-footer' }, [
           h('img', { class: 'site-footer-icon', src: withBase('/copy.png'), alt: '' }),
           h('div', { class: 'site-footer-text' }, '© 2026 竹巴噶举妙法宝箧')
