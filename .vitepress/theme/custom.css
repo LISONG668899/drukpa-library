@@ -758,3 +758,19 @@ body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) .dk-float { visibilit
   .VPNavScreenMenu a[href="/"] { display: none !important; }
   .VPLocalNavOutlineDropdown { display: none !important; }
 }
+
+/* 平板（768–959px）：顶栏本来就有“主页 / 关于我们 / 竹巴噶举”文字菜单，
+   所以不再加主页图标；“搜索”回到顶栏站名右侧（VitePress 原位置），去掉灰框，只留放大镜和“搜索”二字；
+   第二栏只剩“目录”。手机（< 768px）不受影响。 */
+@media (min-width: 768px) and (max-width: 959px) {
+  .dk-home, .dk-msearch { display: none !important; }
+  .VPNavBarSearch { display: flex !important; padding-left: 20px; }
+  .VPNavBarSearch .DocSearch-Button {
+    background: transparent !important; border: none !important; box-shadow: none !important;
+    width: auto !important; padding: 0 8px !important; gap: 6px; color: var(--vp-c-text-2);
+  }
+  .VPNavBarSearch .DocSearch-Button:hover { color: #b06a43; }
+  .VPNavBarSearch .DocSearch-Button .DocSearch-Search-Icon { color: inherit; }
+  .VPNavBarSearch .DocSearch-Button-Placeholder { display: inline-block !important; padding: 0 !important; font-size: 13px; color: inherit; }
+  .VPNavBarSearch .DocSearch-Button-Keys { display: none !important; }
+}
