@@ -743,7 +743,7 @@ body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) .dk-float { visibilit
   .dk-msearch {
     display: inline-flex; align-items: center; gap: 6px;
     position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-    height: 32px; padding: 0 16px; border: 1px solid var(--vp-c-divider); border-radius: 16px;
+    height: 32px; padding: 0 16px; border: 1px solid var(--vp-c-divider); border-radius: 6px;   /* 与简/繁按钮同样的圆角 */
     background: var(--vp-c-bg-soft); color: var(--vp-c-text-2);
     font-size: 14px; font-weight: 500; line-height: 1; white-space: nowrap; cursor: pointer;
     transition: border-color .2s ease, color .2s ease;
