@@ -71,6 +71,12 @@ export default withPwa(defineConfig({
 
   themeConfig: {
     siteTitle: SITE_TITLE,
+    // 界面文字改成中文（手机第二栏的 Menu、菜单里的 Appearance 等）
+    sidebarMenuLabel: '目录',
+    darkModeSwitchLabel: '外观',
+    lightModeSwitchTitle: '切换到浅色',
+    darkModeSwitchTitle: '切换到深色',
+    returnToTopLabel: '回到顶部',
     logo: '/logo.png',
     nav: [
       { text: '主页', link: '/' },
