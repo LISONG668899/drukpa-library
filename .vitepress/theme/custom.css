@@ -750,3 +750,11 @@ body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) .dk-float { visibilit
   }
   .dk-msearch:hover { border-color: #b06a43; color: #b06a43; }
 }
+
+/* 手机、平板：
+   · 右上角菜单里不再列“主页”（顶栏已有主页图标），只留“关于我们”“竹巴噶举”；
+   · 第二栏右侧的“Return to top”去掉（往下滚时右下角有“↑”回顶按钮），第二栏只剩“Menu”和正中的“搜索”。 */
+@media (max-width: 959px) {
+  .VPNavScreenMenu a[href="/"] { display: none !important; }
+  .VPLocalNavOutlineDropdown { display: none !important; }
+}
