@@ -3,3 +3,4 @@ node_modules/
 .vitepress/dist/ 
 buddhism-library/.vitepress/cache/ 
 buddhism-library/.vitepress/dist/ 
+public/search-data.json

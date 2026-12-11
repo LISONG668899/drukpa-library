@@ -4,6 +4,7 @@ import { withBase } from 'vitepress'
 import BackToHome from './BackToHome.vue'
 import ChineseConvert from './ChineseConvert.vue'
 import MobileNav from './MobileNav.vue'
+import SearchHighlight from './SearchHighlight.vue'
 import './custom.css'
 
 export default {
@@ -17,6 +18,8 @@ export default {
       'layout-bottom': () => [
         h(BackToHome),
         h(MobileNav, { part: 'search' }),
+        // 从搜索结果点进来：关键词底色与“上一处 / 下一处”
+        h(SearchHighlight),
         h('footer', { class: 'site-footer' }, [
           h('img', { class: 'site-footer-icon', src: withBase('/copy.png'), alt: '' }),
           h('div', { class: 'site-footer-text' }, '© 2026 竹巴噶举妙法宝箧')

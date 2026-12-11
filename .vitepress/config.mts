@@ -1,6 +1,10 @@
 import { defineConfig } from 'vitepress'
 import { withPwa } from '@vite-pwa/vitepress'
 import { fileURLToPath, URL } from 'node:url'
+import { writeSearchData } from './search-data.mts'
+
+// 站内全文搜索的数据（public/search-data.json）：每次启动开发服务器、构建网站时重新生成
+writeSearchData(fileURLToPath(new URL('..', import.meta.url)))
 
 const SITE_URL = 'https://DrukpaTrove.org'
 const SITE_TITLE = '竹巴噶举妙法宝箧'

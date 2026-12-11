@@ -774,3 +774,21 @@ body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) .dk-float { visibilit
   .VPNavBarSearch .DocSearch-Button-Placeholder { display: inline-block !important; padding: 0 !important; font-size: 13px; color: inherit; }
   .VPNavBarSearch .DocSearch-Button-Keys { display: none !important; }
 }
+
+/* ===== 搜索关键词底色（SearchHighlight.vue） ===== */
+mark.dk-hl { background: rgba(176, 106, 67, .2) !important; color: inherit !important; border-radius: 3px; padding: 0 1px; }
+mark.dk-hl.is-cur { background: rgba(176, 106, 67, .42) !important; }
+html.dark mark.dk-hl { background: rgba(212, 154, 116, .22) !important; }
+html.dark mark.dk-hl.is-cur { background: rgba(212, 154, 116, .45) !important; }
+.dk-hl-nav {
+  position: fixed; z-index: 60; left: 50%; transform: translateX(-50%);
+  bottom: calc(var(--dk-foot-h, 56px) + 16px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 2px; padding: 3px 6px;
+  border-radius: 999px; background: var(--vp-c-bg); border: 1px solid var(--vp-c-divider);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .14); font-size: 14px; color: var(--vp-c-text-2);
+}
+.dk-hl-nav button { min-width: 34px; height: 32px; border-radius: 999px; font-size: 22px; line-height: 1; color: var(--vp-c-text-2); }
+.dk-hl-nav button:hover { background: rgba(176, 106, 67, .1); color: #b06a43; }
+.dk-hl-nav .dk-hl-x { font-size: 18px; color: var(--vp-c-text-3); }
+.dk-hl-pos { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
+@media print { .dk-hl-nav { display: none !important; } mark.dk-hl { background: none !important; } }
