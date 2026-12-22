@@ -9,43 +9,43 @@ title: 首页
   <h1 class="dz-title">竹巴噶举妙法宝箧</h1>
 
   <a class="dz-card" href="/祖师简介/">
-    <span class="dz-card-tib">བླ་མ་གོང་མའི་རྣམ་ཐར</span>
+    <span class="dz-card-tib">བླ་མ་གོང་མའི་རྣམ་ཐར།</span>
     <span class="dz-card-zh">祖师简介</span>
   </a>
   <a class="dz-card" href="/祖师教言/">
-    <span class="dz-card-tib">བླ་མ་གོང་མའི་ཞལ་གདམས</span>
+    <span class="dz-card-tib">བླ་མ་གོང་མའི་ཞལ་གདམས།</span>
     <span class="dz-card-zh">祖师教言</span>
   </a>
   <a class="dz-card" href="/皈依发心/">
-    <span class="dz-card-tib">སྐྱབས་སེམས་ལེན་ཆོག་སྐོར</span>
+    <span class="dz-card-tib">སྐྱབས་སེམས་ལེན་ཆོག་སྐོར།</span>
     <span class="dz-card-zh">皈依发心</span>
   </a>
   <a class="dz-card" href="/达波四法/">
-    <span class="dz-card-tib">དྭགས་པོའི་ཆོས་བཞི་སྐོར</span>
+    <span class="dz-card-tib">དྭགས་པོའི་ཆོས་བཞི་སྐོར།</span>
     <span class="dz-card-zh">达波四法</span>
   </a>
   <a class="dz-card" href="/大手印法/">
-    <span class="dz-card-tib">ངེས་དོན་ཕྱག་རྒྱ་ཆེན་པོའི་སྐོར</span>
+    <span class="dz-card-tib">ངེས་དོན་ཕྱག་རྒྱ་ཆེན་པོའི་སྐོར།</span>
     <span class="dz-card-zh">大手印法</span>
   </a>
   <a class="dz-card" href="/不共引导/">
-    <span class="dz-card-tib">ཐུན་མོང་མ་ཡིན་པ་ཁྲིད་ཀྱི་སྐོར</span>
+    <span class="dz-card-tib">ཐུན་མོང་མ་ཡིན་པ་ཁྲིད་ཀྱི་སྐོར།</span>
     <span class="dz-card-zh">不共引导</span>
   </a>
   <a class="dz-card" href="/中阴教法/">
-    <span class="dz-card-tib">བར་དོ་དང་འཕོ་བའི་སྐོར</span>
+    <span class="dz-card-tib">བར་དོ་དང་འཕོ་བའི་སྐོར།</span>
     <span class="dz-card-zh">中阴教法</span>
   </a>
   <a class="dz-card" href="/修法仪轨/">
-    <span class="dz-card-tib">སྒྲུབ་ཐབས་དང་ཆོ་གའི་སྐོར</span>
+    <span class="dz-card-tib">སྒྲུབ་ཐབས་དང་ཆོ་གའི་སྐོར།</span>
     <span class="dz-card-zh">修法仪轨</span>
   </a>
   <a class="dz-card" href="/祈祷发愿/">
-    <span class="dz-card-tib">གསོལ་འདེབས་སྨོན་ལམ་སྐོར</span>
+    <span class="dz-card-tib">གསོལ་འདེབས་སྨོན་ལམ་སྐོར།</span>
     <span class="dz-card-zh">祈祷发愿</span>
   </a>
   <a class="dz-card" href="/其他资料/">
-    <span class="dz-card-tib">གཞན་དག་རྒྱུན་ཤེས་ཀྱི་སྐོར</span>
+    <span class="dz-card-tib">གཞན་དག་རྒྱུན་ཤེས་ཀྱི་སྐོར།</span>
     <span class="dz-card-zh">其他资料</span>
   </a>
 

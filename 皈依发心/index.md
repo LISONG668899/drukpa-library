@@ -5,7 +5,7 @@ aside: false
 
 <div class="cat-page gyfx-mod">
 
-<p class="cat-tib">སྐྱབས་སེམས་ལེན་ཆོག་སྐོར</p>
+<p class="cat-tib">སྐྱབས་སེམས་ལེན་ཆོག་སྐོར།</p>
 <h1 class="cat-h1">皈依发心</h1>
 
 <div class="cat-grid">
@@ -25,7 +25,7 @@ aside: false
     <span class="cat-sub">白玛嘎波菩萨</span>
   </a>
   <a class="cat-card" href="/皈依发心/三皈依三殊胜/">
-    <span class="cat-tib-sm">སྐྱབས་སེམས་དམ་པ་གསུམ་གྱི་ཁྲིད</span>
+    <span class="cat-tib-sm">སྐྱབས་སེམས་དམ་པ་གསུམ་གྱི་ཁྲིད།</span>
     <span class="cat-title">三皈依三殊胜</span>
     <span class="cat-sub">伊培南哇堪布</span>
   </a>
