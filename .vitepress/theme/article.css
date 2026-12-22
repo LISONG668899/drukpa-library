@@ -20,119 +20,121 @@
    署名     signb 藏文    sign 汉文       居中灰色小字，不加句号
    注释     nh 注释标题   ni 注释条目
    插图     <img class="title-img">
+   字号：读者用右下角的“字号”按钮调大调小（ReadTools.vue 设 --dk-scale，1 = 原大），
+          所以这里的字号、段间距都写成 calc(…px*var(--dk-scale,1))；以后加新的字号也请这样写。
    顺序：先藏文、后对应的汉文；科判放在它的藏文段落之后。
    ============================================================ */
-.dk-art{max-width:720px;margin:0 auto;padding:48px 24px 56px;color:var(--vp-c-text-1);font-family:var(--vp-font-family-base),"Noto Serif Tibetan Web",serif}
+.dk-art{max-width:calc(720px*clamp(1,var(--dk-scale,1),1.25));margin:0 auto;padding:48px 24px 56px;color:var(--vp-c-text-1);font-family:var(--vp-font-family-base),"Noto Serif Tibetan Web",serif}
 .dk-art p,.dk-art h1,.dk-art h2{margin:0;padding:0;border:0;letter-spacing:normal;font-family:inherit;overflow-wrap:break-word}
 .dk-art .tb,.dk-art .gb,.dk-art .ab,.dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .rb,.dk-art .mt,.dk-art .signb{font-family:"Noto Serif Tibetan Web",var(--vp-font-family-base),serif}
 
 /* —— 标题区：标题 → 作者 → 正文，距离全站一致 —— */
 .dk-art .tb,.dk-art .gb,.dk-art .gz,.dk-art h1,.dk-art h2,.dk-art .sub,.dk-art .ab,.dk-art .au{text-align:center;text-wrap:balance}
-.dk-art .tb{font-size:22px;line-height:1.7}
-.dk-art h1,.dk-art h2,.dk-art .sub{font-size:28px;font-weight:700;line-height:1.45;color:inherit}
-.dk-art :is(.gb,.gz){font-size:17px;font-weight:400;line-height:1.7;color:var(--vp-c-text-2)}
-.dk-art .tb + :is(h1,h2,.sub){margin-top:6px}
-.dk-art .gb + .tb{margin-top:2px}
-.dk-art .tb + .gz{margin-top:10px}
-.dk-art .gz + :is(h1,h2){margin-top:4px}
-.dk-art .ab{font-size:15px;line-height:1.7;color:var(--vp-c-text-2);margin-top:10px}
-.dk-art .au{font-size:17px;line-height:1.7;color:var(--vp-c-text-2);margin-top:10px}
+.dk-art .tb{font-size:calc(22px*var(--dk-scale,1));line-height:1.7}
+.dk-art h1,.dk-art h2,.dk-art .sub{font-size:calc(28px*var(--dk-scale,1));font-weight:700;line-height:1.45;color:inherit}
+.dk-art :is(.gb,.gz){font-size:calc(17px*var(--dk-scale,1));font-weight:400;line-height:1.7;color:var(--vp-c-text-2)}
+.dk-art .tb + :is(h1,h2,.sub){margin-top:calc(6px*var(--dk-scale,1))}
+.dk-art .gb + .tb{margin-top:calc(2px*var(--dk-scale,1))}
+.dk-art .tb + .gz{margin-top:calc(10px*var(--dk-scale,1))}
+.dk-art .gz + :is(h1,h2){margin-top:calc(4px*var(--dk-scale,1))}
+.dk-art .ab{font-size:calc(15px*var(--dk-scale,1));line-height:1.7;color:var(--vp-c-text-2);margin-top:calc(10px*var(--dk-scale,1))}
+.dk-art .au{font-size:calc(17px*var(--dk-scale,1));line-height:1.7;color:var(--vp-c-text-2);margin-top:calc(10px*var(--dk-scale,1))}
 .dk-art .ab + .ab,.dk-art .ab + .au,.dk-art .au + .au{margin-top:0}
-.dk-art .au + .tb{margin-top:20px}
-.dk-art :is(h1,h2,.sub,.tb,.ab,.au,.title-img) + :is(.pb,.pz,.vb,.vz,.kp,.sb,.sz,.rb,.rz,.mt,.mz){margin-top:36px}
+.dk-art .au + .tb{margin-top:calc(20px*var(--dk-scale,1))}
+.dk-art :is(h1,h2,.sub,.tb,.ab,.au,.title-img) + :is(.pb,.pz,.vb,.vz,.kp,.sb,.sz,.rb,.rz,.mt,.mz){margin-top:calc(36px*var(--dk-scale,1))}
 /* 同一页里另起一篇：标题上方空得大，像翻开新的一篇 */
-.dk-art :is(.pb,.pz,.vb,.vz,.rz,.rb,.mz,.mt,.sign,.signb,.ni) + :is(.tb,.gb,h2){margin-top:76px}
-.dk-art .title-img{display:block;width:60%;max-width:220px;height:auto;margin:24px auto 0}
+.dk-art :is(.pb,.pz,.vb,.vz,.rz,.rb,.mz,.mt,.sign,.signb,.ni) + :is(.tb,.gb,h2){margin-top:calc(76px*var(--dk-scale,1))}
+.dk-art .title-img{display:block;width:60%;max-width:220px;height:auto;margin:calc(24px*var(--dk-scale,1)) auto 0}
 
-.dk-art .mark{display:block;width:56px;height:56px;margin:22px auto 0}
+.dk-art .mark{display:block;width:56px;height:56px;margin:calc(22px*var(--dk-scale,1)) auto 0}
 .dk-art .logo{display:block;width:120px;height:auto;margin:0 auto}
-.dk-art .mark + p{margin-top:22px}
-.dk-art .logo + p{margin-top:32px}
+.dk-art .mark + p{margin-top:calc(22px*var(--dk-scale,1))}
+.dk-art .logo + p{margin-top:calc(32px*var(--dk-scale,1))}
 
 /* —— 段落 —— */
-.dk-art .pb{font-size:18px;line-height:1.95;text-align:left;text-indent:2em;text-wrap:pretty}
-.dk-art .pz{font-size:20px;line-height:1.95;text-align:justify;text-indent:2em;text-wrap:pretty}
-.dk-art .pb + .pb{margin-top:10px}
-.dk-art .pb + .pz{margin-top:8px}
-.dk-art .pz + .pz{margin-top:12px}
-.dk-art .pz + .pb{margin-top:28px}
+.dk-art .pb{font-size:calc(18px*var(--dk-scale,1));line-height:1.95;text-align:left;text-indent:2em;text-wrap:pretty}
+.dk-art .pz{font-size:calc(20px*var(--dk-scale,1));line-height:1.95;text-align:justify;text-indent:2em;text-wrap:pretty}
+.dk-art .pb + .pb{margin-top:calc(10px*var(--dk-scale,1))}
+.dk-art .pb + .pz{margin-top:calc(8px*var(--dk-scale,1))}
+.dk-art .pz + .pz{margin-top:calc(12px*var(--dk-scale,1))}
+.dk-art .pz + .pb{margin-top:calc(28px*var(--dk-scale,1))}
 
 /* —— 偈颂 —— */
-.dk-art .vb{font-size:18px;line-height:1.85;text-align:center;text-wrap:balance}
-.dk-art .vz{font-size:20px;line-height:1.85;text-align:center;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.dk-art .vb{font-size:calc(18px*var(--dk-scale,1));line-height:1.85;text-align:center;text-wrap:balance}
+.dk-art .vz{font-size:calc(20px*var(--dk-scale,1));line-height:1.85;text-align:center;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
 .dk-art .vb span{display:inline-block;max-width:100%}
 .dk-art .sign,.dk-art .rz{word-break:keep-all;overflow-wrap:anywhere}
-.dk-art .vb + .vz{margin-top:6px}
-.dk-art .vz + .vb{margin-top:16px}
-.dk-art .vz.e + .vb{margin-top:32px}
+.dk-art .vb + .vz{margin-top:calc(6px*var(--dk-scale,1))}
+.dk-art .vz + .vb{margin-top:calc(16px*var(--dk-scale,1))}
+.dk-art .vz.e + .vb{margin-top:calc(32px*var(--dk-scale,1))}
 
 /* 偈颂与段落相接：前后都留开，一眼看得出是两种文体 */
-.dk-art :is(.pz,.pb,.sign) + :is(.vb,.vz){margin-top:26px}
-.dk-art :is(.vz,.vb) + .pb{margin-top:30px}
-.dk-art .vz + .pz{margin-top:24px}
-.dk-art .vb + .pz{margin-top:14px}
-.dk-art .pb + .vz{margin-top:14px}
+.dk-art :is(.pz,.pb,.sign) + :is(.vb,.vz){margin-top:calc(26px*var(--dk-scale,1))}
+.dk-art :is(.vz,.vb) + .pb{margin-top:calc(30px*var(--dk-scale,1))}
+.dk-art .vz + .pz{margin-top:calc(24px*var(--dk-scale,1))}
+.dk-art .vb + .pz{margin-top:calc(14px*var(--dk-scale,1))}
+.dk-art .pb + .vz{margin-top:calc(14px*var(--dk-scale,1))}
 
 /* —— 小标题、科判 —— */
-.dk-art .sb{font-size:18px;font-weight:700;line-height:1.8;text-align:center;text-wrap:balance}
-.dk-art .sz{font-size:20px;font-weight:700;line-height:1.7;text-align:center;text-wrap:balance}
-.dk-art p + .sb,.dk-art p + .sz{margin-top:40px}
+.dk-art .sb{font-size:calc(18px*var(--dk-scale,1));font-weight:700;line-height:1.8;text-align:center;text-wrap:balance}
+.dk-art .sz{font-size:calc(20px*var(--dk-scale,1));font-weight:700;line-height:1.7;text-align:center;text-wrap:balance}
+.dk-art p + .sb,.dk-art p + .sz{margin-top:calc(40px*var(--dk-scale,1))}
 .dk-art .sb + .sb,.dk-art .sz + .sz{margin-top:0}
-.dk-art .sb + .sz{margin-top:2px}
-.dk-art :is(.pb,.vb) + .sz{margin-top:16px}
-.dk-art :is(.sb,.sz) + :is(.pb,.pz,.vb,.vz,.mt,.mz,.rb,.rz){margin-top:14px}
-.dk-art .kp{font-size:20px;font-weight:700;line-height:1.8;text-align:left;text-indent:2em}
-.dk-art p + .kp{margin-top:28px}
-.dk-art .pz + .kp.k1,.dk-art :is(.vz,.rz) + .kp.k1{margin-top:44px}
-.dk-art .pz + .kp.k2,.dk-art :is(.vz,.rz) + .kp.k2{margin-top:36px}
-.dk-art .kp + .kp{margin-top:6px}
-.dk-art :is(.pb,.vb,.mt,.rb) + .kp{margin-top:14px}
-.dk-art .kp + :is(.pz,.vz,.mt,.mz,.rz){margin-top:8px}
-.dk-art .kp + :is(.pb,.vb){margin-top:14px}
+.dk-art .sb + .sz{margin-top:calc(2px*var(--dk-scale,1))}
+.dk-art :is(.pb,.vb) + .sz{margin-top:calc(16px*var(--dk-scale,1))}
+.dk-art :is(.sb,.sz) + :is(.pb,.pz,.vb,.vz,.mt,.mz,.rb,.rz){margin-top:calc(14px*var(--dk-scale,1))}
+.dk-art .kp{font-size:calc(20px*var(--dk-scale,1));font-weight:700;line-height:1.8;text-align:left;text-indent:2em}
+.dk-art p + .kp{margin-top:calc(28px*var(--dk-scale,1))}
+.dk-art .pz + .kp.k1,.dk-art :is(.vz,.rz) + .kp.k1{margin-top:calc(44px*var(--dk-scale,1))}
+.dk-art .pz + .kp.k2,.dk-art :is(.vz,.rz) + .kp.k2{margin-top:calc(36px*var(--dk-scale,1))}
+.dk-art .kp + .kp{margin-top:calc(6px*var(--dk-scale,1))}
+.dk-art :is(.pb,.vb,.mt,.rb) + .kp{margin-top:calc(14px*var(--dk-scale,1))}
+.dk-art .kp + :is(.pz,.vz,.mt,.mz,.rz){margin-top:calc(8px*var(--dk-scale,1))}
+.dk-art .kp + :is(.pb,.vb){margin-top:calc(14px*var(--dk-scale,1))}
 
 /* —— 提示语、咒语 —— */
-.dk-art .rb{font-size:15px;line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
-.dk-art .rz{font-size:16px;line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
-.dk-art p + :is(.rb,.rz){margin-top:4px}
-.dk-art .rb + :is(.vz,.rz,.pz){margin-top:8px}
-.dk-art .rz + :is(.vz,.pz){margin-top:16px}
-.dk-art .mt{font-size:18px;line-height:1.95;text-align:center;text-wrap:balance}
-.dk-art .mz{font-size:20px;line-height:1.85;text-align:center;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
-.dk-art :is(.mt,.mz,.rb,.rz) + :is(.mt,.pb,.vb){margin-top:28px}
-.dk-art .mt + .mt,.dk-art .mz + .mz,.dk-art .rb + .mt{margin-top:4px}
-.dk-art .mt + .pb,.dk-art .rb + .pb{margin-top:10px}
-.dk-art .mt + .vb,.dk-art .rb + .vb{margin-top:14px}
-.dk-art :is(.pb,.vb) + .mt{margin-top:14px}
-.dk-art :is(.pz,.vz) + .mt{margin-top:28px}
-.dk-art :is(.mt,.rb,.pb,.vb) + .mz{margin-top:8px}
-.dk-art :is(.pz,.vz,.rz) + .mz{margin-top:16px}
-.dk-art .mt + :is(.pz,.vz){margin-top:8px}
-.dk-art .mz + :is(.pz,.vz){margin-top:16px}
-.dk-art :is(.mt,.mz) + :is(.rb,.rz){margin-top:4px}
+.dk-art .rb{font-size:calc(15px*var(--dk-scale,1));line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
+.dk-art .rz{font-size:calc(16px*var(--dk-scale,1));line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
+.dk-art p + :is(.rb,.rz){margin-top:calc(4px*var(--dk-scale,1))}
+.dk-art .rb + :is(.vz,.rz,.pz){margin-top:calc(8px*var(--dk-scale,1))}
+.dk-art .rz + :is(.vz,.pz){margin-top:calc(16px*var(--dk-scale,1))}
+.dk-art .mt{font-size:calc(18px*var(--dk-scale,1));line-height:1.95;text-align:center;text-wrap:balance}
+.dk-art .mz{font-size:calc(20px*var(--dk-scale,1));line-height:1.85;text-align:center;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.dk-art :is(.mt,.mz,.rb,.rz) + :is(.mt,.pb,.vb){margin-top:calc(28px*var(--dk-scale,1))}
+.dk-art .mt + .mt,.dk-art .mz + .mz,.dk-art .rb + .mt{margin-top:calc(4px*var(--dk-scale,1))}
+.dk-art .mt + .pb,.dk-art .rb + .pb{margin-top:calc(10px*var(--dk-scale,1))}
+.dk-art .mt + .vb,.dk-art .rb + .vb{margin-top:calc(14px*var(--dk-scale,1))}
+.dk-art :is(.pb,.vb) + .mt{margin-top:calc(14px*var(--dk-scale,1))}
+.dk-art :is(.pz,.vz) + .mt{margin-top:calc(28px*var(--dk-scale,1))}
+.dk-art :is(.mt,.rb,.pb,.vb) + .mz{margin-top:calc(8px*var(--dk-scale,1))}
+.dk-art :is(.pz,.vz,.rz) + .mz{margin-top:calc(16px*var(--dk-scale,1))}
+.dk-art .mt + :is(.pz,.vz){margin-top:calc(8px*var(--dk-scale,1))}
+.dk-art .mz + :is(.pz,.vz){margin-top:calc(16px*var(--dk-scale,1))}
+.dk-art :is(.mt,.mz) + :is(.rb,.rz){margin-top:calc(4px*var(--dk-scale,1))}
 
 /* —— 署名、注释 —— */
-.dk-art .sign,.dk-art .signb{font-size:15px;line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
-.dk-art p + .sign,.dk-art p + .signb{margin-top:32px}
-.dk-art .signb + .pz,.dk-art .signb + .rz{margin-top:4px}
-.dk-art :is(.sign,.signb) + :is(.pb,.vb){margin-top:48px}
+.dk-art .sign,.dk-art .signb{font-size:calc(15px*var(--dk-scale,1));line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
+.dk-art p + .sign,.dk-art p + .signb{margin-top:calc(32px*var(--dk-scale,1))}
+.dk-art .signb + .pz,.dk-art .signb + .rz{margin-top:calc(4px*var(--dk-scale,1))}
+.dk-art :is(.sign,.signb) + :is(.pb,.vb){margin-top:calc(48px*var(--dk-scale,1))}
 .dk-art .sign + .sign,.dk-art .signb + .sign,.dk-art .signb + .signb{margin-top:0}
 .dk-art .sign span,.dk-art .nb{white-space:nowrap}   /* 译师名字、包了 nb 的词句不从中间断开 */
-.dk-art .nh{font-size:16px;font-weight:700;line-height:1.8;margin-top:32px}
-.dk-art .ni{font-size:16px;line-height:1.8;color:var(--vp-c-text-2);margin-top:4px;text-align:justify}
-.dk-art .nh + .ni{margin-top:8px}
+.dk-art .nh{font-size:calc(16px*var(--dk-scale,1));font-weight:700;line-height:1.8;margin-top:calc(32px*var(--dk-scale,1))}
+.dk-art .ni{font-size:calc(16px*var(--dk-scale,1));line-height:1.8;color:var(--vp-c-text-2);margin-top:calc(4px*var(--dk-scale,1));text-align:justify}
+.dk-art .nh + .ni{margin-top:calc(8px*var(--dk-scale,1))}
 
 /* —— 手机 —— */
 @media (max-width:640px){
   .dk-art p.w{word-break:normal;overflow-wrap:break-word}   /* 有一句长过手机一行的，照平常换行 */
   .dk-art .vb span{display:block}   /* 手机上藏文偈颂一律一句一行，避免有的行一句、有的行两句 */
   .dk-art{padding:24px 18px 44px}
-  .dk-art .tb{font-size:20px}
-  .dk-art h1,.dk-art h2,.dk-art .sub{font-size:24px}
-  .dk-art .ab{font-size:14px}
-  .dk-art .au{font-size:16px}
-  .dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .mt{font-size:17px}
-  .dk-art .pz,.dk-art .vz,.dk-art .sz,.dk-art .kp,.dk-art .mz{font-size:19px}
-  .dk-art .rb{font-size:14px}
-  .dk-art .rz{font-size:15px}
+  .dk-art .tb{font-size:calc(20px*var(--dk-scale,1))}
+  .dk-art h1,.dk-art h2,.dk-art .sub{font-size:calc(24px*var(--dk-scale,1))}
+  .dk-art .ab{font-size:calc(14px*var(--dk-scale,1))}
+  .dk-art .au{font-size:calc(16px*var(--dk-scale,1))}
+  .dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .mt{font-size:calc(17px*var(--dk-scale,1))}
+  .dk-art .pz,.dk-art .vz,.dk-art .sz,.dk-art .kp,.dk-art .mz{font-size:calc(19px*var(--dk-scale,1))}
+  .dk-art .rb{font-size:calc(14px*var(--dk-scale,1))}
+  .dk-art .rz{font-size:calc(15px*var(--dk-scale,1))}
   .dk-art .title-img{max-width:160px}
 }

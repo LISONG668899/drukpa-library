@@ -10,7 +10,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-const SKIP_TOP = new Set(['node_modules', 'public', 'docs', 'drukpa', 'contact', '.vitepress', '.git'])
+const SKIP_TOP = new Set(['node_modules', 'public', 'docs', 'drukpa', 'contact', 'saved', '.vitepress', '.git'])
 
 const ENT: Record<string, string> = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", apos: "'" }
 function plain(md: string): string {

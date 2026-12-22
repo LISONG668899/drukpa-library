@@ -1,6 +1,7 @@
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { ref, watch, onMounted, onUnmounted } from 'vue'
 import { withBase, onContentUpdated } from 'vitepress'
+import { trad } from './zh'
 
 // 简/繁切换：只转换中文汉字，藏文(U+0F00-0FFF)绝不受影响。
 // 按钮放在顶部导航栏右侧(nav-bar-content-after 插槽)，全站界面+正文一起转。
@@ -10,6 +11,7 @@ const SCRIPT_SRC = withBase('/opencc/cn2t.js')
 const TARGET = 'tw'                            // 繁体标准：tw=台湾(裡/麵)；如需 canonical 标准改为 't'
 
 const mode = ref('s')
+watch(mode, (m) => { trad.value = m === 't' })   // 让自己带简繁两种写法的按钮（data-zh）跟着换
 let converter = null
 let observer = null
 let raf = 0
@@ -42,7 +44,7 @@ function eachTextNode(fn) {
     acceptNode(n) {
       const p = n.parentElement
       if (!p) return NodeFilter.FILTER_REJECT
-      if (SKIP.has(p.tagName) || p.closest('.st-toggle')) return NodeFilter.FILTER_REJECT
+      if (SKIP.has(p.tagName) || p.closest('.st-toggle, [data-zh]')) return NodeFilter.FILTER_REJECT
       if (!HAN.test(n.data)) return NodeFilter.FILTER_SKIP
       return NodeFilter.FILTER_ACCEPT
     }

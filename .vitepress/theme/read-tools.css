@@ -1,0 +1,104 @@
+/* ============================================================
+   字号、书签（ReadTools.vue）与收藏（SaveText.vue、SavedList.vue）
+   ============================================================ */
+.dk-leaf { display: block; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; pointer-events: none; }
+html.dark .dk-leaf.is-line { filter: brightness(1.7) saturate(.8); }
+
+/* —— 右下角：最下字号，其上书签；“返回顶部”往下滚过一屏才出现，排在它们上面，出现时别的按钮不移位 —— */
+.dk-tools {
+  position: fixed; z-index: 200;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(var(--dk-foot-h) + 14px + env(safe-area-inset-bottom, 0px));
+  display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
+}
+.dk-tools .dk-float { position: static; }
+.dk-reading .dk-top { bottom: calc(var(--dk-foot-h) + 14px + 108px + env(safe-area-inset-bottom, 0px)); }
+.dk-size { display: flex; flex-direction: column; align-items: center; border-radius: 22px; }
+.dk-size.open { border: 1px solid var(--vp-c-divider); background: var(--vp-c-bg-elv); box-shadow: 0 4px 18px rgba(0, 0, 0, .14); }
+.dk-size.open .dk-size-main { border-color: transparent; box-shadow: none; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.dk-size > button:not(.dk-float) { display: grid; place-items: center; width: 44px; height: 46px; color: #b06a43; }
+html.dark .dk-size > button:not(.dk-float) { color: #d49a74; }
+.dk-size > button:disabled { opacity: .3; cursor: default; }
+.dk-size-val { font-size: 12px; line-height: 1; padding: 2px 0; color: var(--vp-c-text-2); font-variant-numeric: tabular-nums; }
+.dk-bm-menu { display: flex; flex-direction: column; min-width: 136px; padding: 6px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-elv); box-shadow: 0 6px 24px rgba(0, 0, 0, .14); }
+.dk-bm-menu button { padding: 10px 12px; border-radius: 8px; text-align: left; font-size: 15px; line-height: 1.4; color: var(--vp-c-text-1); }
+.dk-bm-menu button:hover { background: rgba(176, 106, 67, .1); color: #b06a43; }
+.dk-bm-menu .is-del { color: var(--vp-c-text-2); }
+body:has(.dk-size.open, .dk-bm-menu) .dk-top { visibility: hidden; }
+body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) :is(.dk-tools, .dk-toast, .dk-save-desk) { visibility: hidden; }
+.dk-tools .dk-float, .dk-top { transition: background .2s, color .2s, opacity .25s; }
+@media (max-width: 959px) {
+  .dk-quiet .dk-tools .dk-float, .dk-quiet .dk-top { opacity: .38; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+}
+@media (min-width: 960px) {
+  .dk-tools { right: 30px; bottom: calc(var(--dk-foot-h) + 20px); }
+  .dk-reading .dk-top { bottom: calc(var(--dk-foot-h) + 20px + 108px); }
+}
+
+/* —— 正文里的书签：绿叶浮在这一段第一个字的左边，不占位置 —— */
+.dk-art .dk-bm-mark { position: relative; font-style: normal; text-indent: 0; }
+.dk-art .dk-bm-mark img { position: absolute; right: 3px; bottom: -.12em; max-width: none; width: auto; height: 1.05em; }
+
+/* —— 屏幕下方的提示：“书签已放好”“回到书签 | 从头读” —— */
+.dk-toast {
+  position: fixed; z-index: 60; left: 50%; transform: translateX(-50%);
+  bottom: calc(var(--dk-foot-h) + 18px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px;
+  border: 1px solid var(--vp-c-divider); border-radius: 999px; background: var(--vp-c-bg-elv);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, .14); font-size: 15px; white-space: nowrap; color: var(--vp-c-text-1);
+}
+.dk-toast button { margin: 0 -8px 0 4px; padding: 4px 10px; border-left: 1px solid var(--vp-c-divider); font-size: 15px; color: #b06a43; }
+html.dark .dk-toast button { color: #d49a74; }
+
+/* —— 收藏按钮与入口 —— */
+:is(.dk-save, .dk-shelf-nav, .dk-shelf-screen, .dk-shelf-link, .dk-saved-how) svg { flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.dk-save, .dk-shelf-link {
+  display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 11px;
+  border: 1px solid var(--vp-c-divider); border-radius: 6px; background: var(--vp-c-bg-soft); color: var(--vp-c-text-2);
+  font-size: 14px; font-weight: 500; line-height: 1; white-space: nowrap; cursor: pointer; transition: border-color .2s, color .2s;
+}
+.dk-save:hover, .dk-shelf-link:hover { border-color: #b06a43; color: #b06a43; }
+.dk-save.on { color: #b06a43; border-color: rgba(176, 106, 67, .5); }
+html.dark .dk-save.on { color: #d49a74; border-color: rgba(212, 154, 116, .5); }
+.dk-save.on svg { fill: currentColor; }
+.dk-shelf-bar { display: flex; align-items: center; gap: 8px; margin-left: auto; padding: 7px 16px 7px 0; }
+.dk-shelf-link.beside { display: none; }                         /* 手机：文章页只放“收藏”，“我的收藏”在右上角菜单里 */
+@media (min-width: 768px) { .dk-shelf-bar { padding-right: 32px; } .dk-shelf-link.beside { display: inline-flex; } }
+.dk-save-desk, .dk-shelf-nav { display: none; }
+@media (min-width: 960px) {
+  .dk-save-desk {
+    display: inline-flex; position: fixed; z-index: 20; right: 30px; top: calc(var(--vp-nav-height) + 16px);
+    justify-content: center; width: 40px; height: 36px; padding: 0; background: var(--vp-c-bg);
+  }
+  .dk-save-desk span { display: none; }                          /* 窗口不够宽时只留标志，免得压到正文 */
+  .dk-shelf-nav {
+    display: inline-flex; align-items: center; gap: 4px; margin-left: 12px; padding: 4px 6px;
+    font-size: 14px; font-weight: 500; line-height: 1.6; color: var(--vp-c-text-1); transition: color .2s;
+  }
+  .dk-shelf-nav:hover, .dk-shelf-nav.on { color: #b06a43; }
+}
+@media (min-width: 1200px) { .dk-save-desk { width: auto; padding: 0 13px; } .dk-save-desk span { display: inline; } }
+.dk-shelf-screen { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid var(--vp-c-divider); padding: 12px 0 11px; font-size: 14px; font-weight: 500; line-height: 24px; color: var(--vp-c-text-1); }
+
+/* —— 目录卡片角上的小绿叶 —— */
+.cat-page .cat-card { position: relative; }
+.dk-card-leaf { position: absolute; top: 8px; right: 9px; }
+
+/* —— “我的收藏”页 —— */
+.dk-saved ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.dk-saved li { display: flex; align-items: center; gap: 12px; padding: 0 16px 0 20px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft); }
+.dk-saved-t { flex: 1; min-width: 0; padding: 16px 0; text-decoration: none; }
+.dk-saved-t span { display: block; text-wrap: pretty; }
+.dk-saved-t:hover .cat-title { color: #b06a43; }
+.dk-saved-op { flex: none; display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--vp-c-text-2); }
+.dk-saved-op em { font-style: normal; font-variant-numeric: tabular-nums; }
+.dk-saved-op button { min-height: 36px; padding: 0 10px; border: 1px solid var(--vp-c-divider); border-radius: 6px; font-size: 13px; color: var(--vp-c-text-2); transition: border-color .2s, color .2s; }
+.dk-saved-op button:hover { border-color: #b06a43; color: #b06a43; }
+.dk-saved h2 { margin: 36px 0 14px; padding: 0; border: 0; text-align: center; font-size: 18px; font-weight: 600; line-height: 1.5; color: var(--vp-c-text-1); }
+.dk-saved-none { margin: 8px 0 0; text-align: center; font-size: 16px; color: var(--vp-c-text-2); }
+.dk-saved-how { margin-top: 40px; font-size: 14px; line-height: 1.8; color: var(--vp-c-text-2); }
+.dk-saved-how p { position: relative; margin: 0 0 8px; padding-left: 26px; }
+.dk-saved-how p > :is(svg, i) { position: absolute; left: 0; top: 4px; }
+.dk-saved-how .is-note { color: var(--vp-c-text-3); }
+
+@media print { .dk-tools, .dk-toast, .dk-bm-mark, .dk-save-desk, .dk-shelf-bar, .dk-card-leaf { display: none !important; } }

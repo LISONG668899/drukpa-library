@@ -70,7 +70,9 @@ export default withPwa(defineConfig({
     ['meta', { name: 'theme-color', content: '#b06a43' }],
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'default' }],
-    ['meta', { name: 'apple-mobile-web-app-title', content: APP_NAME }]
+    ['meta', { name: 'apple-mobile-web-app-title', content: APP_NAME }],
+    // 读者选过的字号：页面显示之前就设好，免得先小后大跳一下（按钮在 theme/ReadTools.vue）
+    ['script', {}, "try{var s=+localStorage.getItem('dk-read-scale');if(s>0)document.documentElement.style.setProperty('--dk-scale',s)}catch(e){}"]
   ],
 
   themeConfig: {
@@ -225,7 +227,11 @@ export default withPwa(defineConfig({
     workbox: {
       globPatterns: ['**/*.{js,css,html,woff2,woff,ttf,png,jpg,jpeg,svg,webp,ico}'],
       maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
-      cleanupOutdatedCaches: true
+      cleanupOutdatedCaches: true,
+      // 网址后面带参数（?v=2、?hl=关键词、微信加的 ?from=… 等）时，照样从离线缓存里取那一页
+      ignoreURLParametersMatching: [/.*/],
+      // 缓存里没有的网址交给服务器，不再一律拿主页顶替（插件默认是 'index.html'，老读者因此被带到主页）
+      navigateFallback: null
     }
   }
 }))
