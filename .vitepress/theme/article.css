@@ -6,6 +6,7 @@
    文章页里不要再写 <style>（会串到别的页面上去）。
 
    标题区   tb 藏文标题   h1 汉文标题   sub 副标题（与标题同大）
+            gb 梵语题名的藏文   gz 梵语题名的音译（小一号、灰色，不与正题争）
             一页里另起一篇时，第二篇的汉文标题用 h2，样子与 h1 相同
             ab 藏文作者   au 汉文作者
    段落     pb 藏文段落   pz 汉文段落     首行缩进两字，两端对齐
@@ -23,20 +24,24 @@
    ============================================================ */
 .dk-art{max-width:720px;margin:0 auto;padding:48px 24px 56px;color:var(--vp-c-text-1);font-family:var(--vp-font-family-base),"Noto Serif Tibetan Web",serif}
 .dk-art p,.dk-art h1,.dk-art h2{margin:0;padding:0;border:0;letter-spacing:normal;font-family:inherit;overflow-wrap:break-word}
-.dk-art .tb,.dk-art .ab,.dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .rb,.dk-art .mt,.dk-art .signb{font-family:"Noto Serif Tibetan Web",var(--vp-font-family-base),serif}
+.dk-art .tb,.dk-art .gb,.dk-art .ab,.dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .rb,.dk-art .mt,.dk-art .signb{font-family:"Noto Serif Tibetan Web",var(--vp-font-family-base),serif}
 
 /* —— 标题区：标题 → 作者 → 正文，距离全站一致 —— */
-.dk-art .tb,.dk-art h1,.dk-art h2,.dk-art .sub,.dk-art .ab,.dk-art .au{text-align:center;text-wrap:balance}
+.dk-art .tb,.dk-art .gb,.dk-art .gz,.dk-art h1,.dk-art h2,.dk-art .sub,.dk-art .ab,.dk-art .au{text-align:center;text-wrap:balance}
 .dk-art .tb{font-size:20px;line-height:1.7}
 .dk-art h1,.dk-art h2,.dk-art .sub{font-size:26px;font-weight:700;line-height:1.45;color:inherit}
+.dk-art :is(.gb,.gz){font-size:16px;font-weight:400;line-height:1.7;color:var(--vp-c-text-2)}
 .dk-art .tb + :is(h1,h2,.sub){margin-top:6px}
+.dk-art .gb + .tb{margin-top:2px}
+.dk-art .tb + .gz{margin-top:10px}
+.dk-art .gz + :is(h1,h2){margin-top:4px}
 .dk-art .ab{font-size:14px;line-height:1.7;color:var(--vp-c-text-2);margin-top:10px}
 .dk-art .au{font-size:16px;line-height:1.7;color:var(--vp-c-text-2);margin-top:10px}
 .dk-art .ab + .ab,.dk-art .ab + .au,.dk-art .au + .au{margin-top:0}
 .dk-art .au + .tb{margin-top:20px}
 .dk-art :is(h1,h2,.sub,.tb,.ab,.au,.title-img) + :is(.pb,.pz,.vb,.vz,.kp,.sb,.sz,.rb,.rz,.mt,.mz){margin-top:36px}
 /* 同一页里另起一篇：标题上方空得大，像翻开新的一篇 */
-.dk-art :is(.pb,.pz,.vb,.vz,.rz,.rb,.mz,.mt,.sign,.signb,.ni) + :is(.tb,h2){margin-top:76px}
+.dk-art :is(.pb,.pz,.vb,.vz,.rz,.rb,.mz,.mt,.sign,.signb,.ni) + :is(.tb,.gb,h2){margin-top:76px}
 .dk-art .title-img{display:block;width:60%;max-width:220px;height:auto;margin:24px auto 0}
 
 .dk-art .mark{display:block;width:56px;height:56px;margin:22px auto 0}
