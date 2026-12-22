@@ -47,6 +47,7 @@ body:has(.VPLocalSearchBox, .VPNavScreen, .VPSidebar.open) :is(.dk-tools, .dk-to
   border: 1px solid var(--vp-c-divider); border-radius: 999px; background: var(--vp-c-bg-elv);
   box-shadow: 0 6px 24px rgba(0, 0, 0, .14); font-size: 15px; white-space: nowrap; color: var(--vp-c-text-1);
 }
+body:has(.dk-hl-nav) .dk-toast { bottom: calc(var(--dk-foot-h) + 18px + 50px + env(safe-area-inset-bottom, 0px)); }   /* 从搜索结果来时，让开“上一处 / 下一处” */
 .dk-toast button { margin: 0 -8px 0 4px; padding: 4px 10px; border-left: 1px solid var(--vp-c-divider); font-size: 15px; color: #b06a43; }
 html.dark .dk-toast button { color: #d49a74; }
 
