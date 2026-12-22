@@ -4,7 +4,7 @@ layout: page
 ---
 
 <div class="dk-art zsjj-mod">
-<p class="tb">ཀུན་མཁྱེན་པདྨ་དཀར་པོ</p>
+<p class="tb">ཀུན་མཁྱེན་པདྨ་དཀར་པོ།</p>
 <h1>遍知·白玛嘎波简介</h1>
 <p class="vz">无垢佛法甘露水，净除有情一切痴，</p>
 <p class="vz e">恩赐智慧珍宝海，顶礼白玛嘎波尊。</p>
