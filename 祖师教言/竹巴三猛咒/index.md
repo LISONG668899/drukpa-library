@@ -3,251 +3,30 @@ layout: page
 title: 竹巴《三猛咒》
 ---
 
-<div id="san-meng-zhou-page" class="jy-page">
-
-<p class="jy-title-bo" style="font-size:var(--bo-title-size)!important;">༈ དཔལ་འབྲུག་པའི་དྲག་སྔགས་ཚིག་གསུམ་བཞུགས་སོ།།</p>
-<h1 class="intro-title" style="font-size:var(--zh-title-size)!important;">竹巴《三猛咒》</h1>
-<p class="intro-author">藏巴甲热·益西多杰 著</p>
-
-<p class="m-head-bo">ཅི་ཡོང་བར་ཤོག</p>
-<p class="bo">རྣམ་རྟོག་ཅི་ཡོང་བར་ཤོག་ཅིག ཉོན་མོངས་པ་ཅི་ཡོང་བར་ཤོག་ཅིག ལྷ་འདྲེ་ཅི་ཡོང་བར་ཤོག་ཅིག སྡུག་བསྔལ་ཅི་ཡོང་བར་ཤོག་ཅིག ན་ཚ་ཅི་ཡོང་བར་ཤོག་ཅིག འཆི་རྐྱེན་ཅི་ཡོང་བར་ཤོག་ཅིག མི་རྙེད་པ་ཅི་ཡོང་བར་ཤོག་ཅིག མི་བདེ་བ་ཅི་ཡོང་བར་ཤོག་ཅིག མི་སྙན་པ་ཅི་ཡོང་བར་ཤོག་ཅིག སྨད་པ་ཅི་ཡོང་བར་ཤོག་ཅིག རྐྱེན་ངན་ཅི་ཡོང་བར་ཤོག་ཅིག བར་ཆད་ཅི་ཡོང་བར་ཤོག་ཅིག ལེགས་ཉེས་ཅི་ཡོང་བར་ཤོག་ཅིག །</p>
-<p class="sec-label zh-body-text">【让它来】</p>
-<p class="intro-body zh-body-text">寻思让它来，烦恼让它来，鬼神让它来，痛苦让它来，疾病让它来，死亡让它来，衰败让它来，痛苦让它来，毁谤让它来，讥讽让它来，违缘让它来，障碍让它来，好事坏事让它来。</p>
-
-<p class="m-head-bo">གང་ལྟར་འགྲོ་བར་སོང་</p>
-<p class="bo">རྙེད་པ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། བདེ་བ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། སྙན་པ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། བསྟོད་པ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ལུས་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། སྲོག་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ལང་ཚོ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། མཛའ་བཤེས་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ནོར་རྫས་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ཚེ་འདིར་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ཕྱི་མར་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། རེ་འདོད་ཐམས་ཅད་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། །</p>
-<p class="sec-label zh-body-text">【随它去】</p>
-<p class="intro-body zh-body-text">利益随它去，快乐随它去，赞誉随它去，称赞随它去，身体随它去，寿命随它去，青春随它去，友情随它去，财物随它去，今世随它去，来世随它去，一切期望随它去。</p>
-
-<p class="m-head-bo">ཅིས་ཀྱང་དགོས་པ་མེད</p>
-<p class="bo">ཟས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། གོས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ནོར་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཁང་ཁྱིམ་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཡོ་བྱད་ཀྱིས་ཅི་ཀྱང་དགོས་པ་མེད་དོ། གཉེན་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། གྲོགས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། དགའ་གྲོགས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། འཁོར་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཐོབ་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། སྙན་པས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཐམས་ཅད་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། །</p>
-<p class="sec-label zh-body-text">【无所求】</p>
-<p class="intro-body zh-body-text">饮食无所求，衣物无所求，财富无所求，房屋无所求，器具无所求，亲情无所求，友情无所求，爱情无所求，眷属无所求，权势无所求，名闻无所求，一切无所求。</p>
-
-<p class="bo-verse">བཟང་ངན་ལ་རོ་སྙོམས་པར་ཤོག་ཅིག །<br>རེ་དོགས་ཐམས་ཅད་མེད་པར་ཤོག་ཅིག །<br>བདག་འཛིན་རྩད་ནས་ཆོད་པར་ཤོག་ཅིག །<br>རང་སེམས་ལ་དབང་ཐུབ་པར་ཤོག་ཅིག །</p>
-<p class="m-colo-bo">གུ་ཕུ་མཁྱེན་བརྩེ་ནས་འགྲེལ་ཞིང་བསྒྱུར།</p>
-<p class="intro-verse zh-body-text">祈愿一味好与坏，<br>祈愿无有希忧心，<br>祈愿根除诸我执，<br>祈愿自心得自在。</p>
-
-<p class="intro-sign first">古普·钦哲仁波切译释</p>
-
+<div class="dk-art zsjy-mod">
+<p class="tb">༈ དཔལ་འབྲུག་པའི་དྲག་སྔགས་ཚིག་གསུམ་བཞུགས་སོ།།</p>
+<h1>竹巴《三猛咒》</h1>
+<p class="au">藏巴甲热·益西多杰 著</p>
+<p class="sb">ཅི་ཡོང་བར་ཤོག</p>
+<p class="pb">རྣམ་རྟོག་ཅི་ཡོང་བར་ཤོག་ཅིག ཉོན་མོངས་པ་ཅི་ཡོང་བར་ཤོག་ཅིག ལྷ་འདྲེ་ཅི་ཡོང་བར་ཤོག་ཅིག སྡུག་བསྔལ་ཅི་ཡོང་བར་ཤོག་ཅིག ན་ཚ་ཅི་ཡོང་བར་ཤོག་ཅིག འཆི་རྐྱེན་ཅི་ཡོང་བར་ཤོག་ཅིག མི་རྙེད་པ་ཅི་ཡོང་བར་ཤོག་ཅིག མི་བདེ་བ་ཅི་ཡོང་བར་ཤོག་ཅིག མི་སྙན་པ་ཅི་ཡོང་བར་ཤོག་ཅིག སྨད་པ་ཅི་ཡོང་བར་ཤོག་ཅིག རྐྱེན་ངན་ཅི་ཡོང་བར་ཤོག་ཅིག བར་ཆད་ཅི་ཡོང་བར་ཤོག་ཅིག ལེགས་ཉེས་ཅི་ཡོང་བར་ཤོག་ཅིག །</p>
+<p class="sz">【让它来】</p>
+<p class="pz">寻思让它来，烦恼让它来，鬼神让它来，痛苦让它来，疾病让它来，死亡让它来，衰败让它来，痛苦让它来，毁谤让它来，讥讽让它来，违缘让它来，障碍让它来，好事坏事让它来。</p>
+<p class="sb">གང་ལྟར་འགྲོ་བར་སོང་</p>
+<p class="pb">རྙེད་པ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། བདེ་བ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། སྙན་པ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། བསྟོད་པ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ལུས་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། སྲོག་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ལང་ཚོ་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། མཛའ་བཤེས་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ནོར་རྫས་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ཚེ་འདིར་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། ཕྱི་མར་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། རེ་འདོད་ཐམས་ཅད་གང་ལྟར་འགྲོ་བར་སོང་ངོ་། །</p>
+<p class="sz">【随它去】</p>
+<p class="pz">利益随它去，快乐随它去，赞誉随它去，称赞随它去，身体随它去，寿命随它去，青春随它去，友情随它去，财物随它去，今世随它去，来世随它去，一切期望随它去。</p>
+<p class="sb">ཅིས་ཀྱང་དགོས་པ་མེད</p>
+<p class="pb">ཟས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། གོས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ནོར་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཁང་ཁྱིམ་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཡོ་བྱད་ཀྱིས་ཅི་ཀྱང་དགོས་པ་མེད་དོ། གཉེན་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། གྲོགས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། དགའ་གྲོགས་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། འཁོར་གྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཐོབ་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། སྙན་པས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། ཐམས་ཅད་ཀྱིས་ཅིས་ཀྱང་དགོས་པ་མེད་དོ། །</p>
+<p class="sz">【无所求】</p>
+<p class="pz">饮食无所求，衣物无所求，财富无所求，房屋无所求，器具无所求，亲情无所求，友情无所求，爱情无所求，眷属无所求，权势无所求，名闻无所求，一切无所求。</p>
+<p class="vb">བཟང་ངན་ལ་རོ་སྙོམས་པར་ཤོག་ཅིག །</p>
+<p class="vb">རེ་དོགས་ཐམས་ཅད་མེད་པར་ཤོག་ཅིག །</p>
+<p class="vb">བདག་འཛིན་རྩད་ནས་ཆོད་པར་ཤོག་ཅིག །</p>
+<p class="vb">རང་སེམས་ལ་དབང་ཐུབ་པར་ཤོག་ཅིག །</p>
+<p class="signb">གུ་ཕུ་མཁྱེན་བརྩེ་ནས་འགྲེལ་ཞིང་བསྒྱུར།</p>
+<p class="vz">祈愿一味好与坏，</p>
+<p class="vz">祈愿无有希忧心，</p>
+<p class="vz">祈愿根除诸我执，</p>
+<p class="vz e">祈愿自心得自在。</p>
+<p class="sign"><span>古普·钦哲仁波切译</span>释</p>
 </div>
-
-<style>
-/* 本页独立排版：只作用于《三猛咒》，无需修改 custom.css
-   字号体系已对齐全站标准（参照大手印法等 xxx-mod 模块的通用数值）：
-   藏文正文/偈颂 16px，中文正文/偈颂 18px，标题26px，
-   藏文标题20px，译者落款14px。 */
-.jy-page {
-  --bo-body-size: 16px;   /* 藏文正文/偈颂/小标题，全站统一标准 */
-  --zh-body-size: 18px;   /* 中文正文/偈颂/小标题，全站统一标准 */
-  --bo-title-size: 20px;  /* 顶部藏文标题，全站统一标准 */
-  --zh-title-size: 26px;  /* 顶部中文标题，全站统一标准 */
-  --top-author-size: 16px;
-  --translator-size: 14px; /* 底部译者署名，全站统一标准 */
-  --page-text-color: var(--vp-c-text-1);
-
-  max-width: 720px;
-  margin: 0 auto;
-  padding: 30px 32px 56px;
-  color: var(--page-text-color);
-  -webkit-text-size-adjust: 100%;
-  text-size-adjust: 100%;
-}
-
-@font-face {
-  font-family: "Noto Serif Tibetan Web";
-  src: url('/fonts/NotoSerifTibetan-bo.woff2') format('woff2');
-  font-display: swap;
-  unicode-range: U+0F00-0FFF;
-}
-
-/* 所有藏文统一使用同一字体文件；去掉有歧义的"Noto Serif Tibetan"（无Web后缀）
-   备用字体——那个名字依赖设备本地是否装了同名字体，装了什么版本全看运气，
-   是之前跨设备显示不一致（比如居中失效）的根源，此处强制只走自建字体文件。 */
-.jy-page .bo,
-.jy-page .bo-verse,
-.jy-page .jy-title-bo,
-.jy-page .m-head-bo,
-.jy-page .m-colo-bo {
-  font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base), serif !important;
-  color: var(--page-text-color) !important;
-  -webkit-text-fill-color: var(--page-text-color) !important;
-  opacity: 1 !important;
-  text-shadow: none !important;
-}
-
-/* ==================== 顶部标题区 ==================== */
-.jy-page > .jy-title-bo {
-  display: block !important;
-  width: 100% !important;
-  box-sizing: border-box !important;
-  margin: 0 0 6px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-  font-size: var(--bo-title-size) !important;
-  font-weight: 400 !important;
-  line-height: 1.6 !important;
-}
-
-.jy-page > .intro-title {
-  display: block !important;
-  width: 100% !important;
-  box-sizing: border-box !important;
-  margin: 3px 0 16px !important;
-  padding: 0 !important;
-  border: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-  font-size: var(--zh-title-size) !important;
-  font-weight: 700 !important;
-  line-height: 1.45 !important;
-  color: var(--page-text-color) !important;
-  -webkit-text-fill-color: var(--page-text-color) !important;
-}
-
-.jy-page > .intro-author {
-  margin: 0 0 8px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-  font-size: var(--top-author-size) !important;
-  font-weight: 400 !important;
-  line-height: 1.6 !important;
-  color: var(--page-text-color) !important;
-  -webkit-text-fill-color: var(--page-text-color) !important;
-}
-
-/* ==================== 藏文正文 ==================== */
-/* 藏文小标题、散文正文、偈颂、译者藏文行，字号完全相同，
-   跟全站藏文正文标准(16px)一致 */
-.jy-page > .m-head-bo,
-.jy-page > .bo,
-.jy-page > .bo-verse,
-.jy-page > .m-colo-bo {
-  font-size: var(--bo-body-size) !important;
-  font-weight: 400 !important;
-  line-height: 1.9 !important;
-}
-
-.jy-page > .m-head-bo {
-  display: block !important;
-  float: none !important;
-  width: 100% !important;
-  box-sizing: border-box !important;
-  margin: 34px auto 8px !important;
-  padding: 0 !important;
-  transform: none !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-}
-
-.jy-page > .bo {
-  margin: 0 0 12px !important;
-  padding: 0 !important;
-  text-align: left !important;
-  text-indent: 0 !important;
-}
-
-.jy-page > .bo-verse {
-  margin: 8px 0 12px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-}
-
-.jy-page > .m-colo-bo {
-  margin: 2px 0 16px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-}
-
-/* ==================== 中文正文 ==================== */
-/*
-  以本页唯一 ID 限定 + !important，即使 custom.css 或 VitePress
-  另有同名类，也不会把其中某一类改大或改小。
-*/
-#san-meng-zhou-page > .zh-body-text {
-  font-size: var(--zh-body-size) !important;
-  font-family: inherit !important;
-  font-weight: 400 !important;
-  font-style: normal !important;
-  font-variant: normal !important;
-  font-stretch: normal !important;
-  text-transform: none !important;
-  -webkit-text-size-adjust: 100% !important;
-  text-size-adjust: 100% !important;
-}
-.jy-page > .sec-label,
-.jy-page > .intro-body,
-.jy-page > .intro-verse {
-  font-size: var(--zh-body-size) !important;
-  font-weight: 400 !important;
-  color: var(--page-text-color) !important;
-  -webkit-text-fill-color: var(--page-text-color) !important;
-  opacity: 1 !important;
-  text-shadow: none !important;
-}
-
-/* 中文分类小标题【……】：字号与正文一致，加粗+字距做出层级感，
-   不再用超大字号制造差异 */
-.jy-page > .sec-label {
-  margin: 18px 0 10px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-  font-weight: 700 !important;
-  line-height: 1.6 !important;
-  letter-spacing: 2px !important;
-}
-
-.jy-page > .intro-body {
-  margin: 0 0 16px !important;
-  padding: 0 !important;
-  text-align: justify !important;
-  text-indent: 2em !important;
-  line-height: 1.95 !important;
-}
-
-.jy-page > .intro-verse {
-  margin: 6px 0 24px !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-  line-height: 1.9 !important;
-  letter-spacing: 1px !important;
-}
-
-/* ==================== 底部译者署名 ==================== */
-.jy-page > .intro-sign,
-.jy-page > .intro-sign.first {
-  display: block !important;
-  margin: 34px 0 0 !important;
-  padding: 0 !important;
-  text-align: center !important;
-  text-indent: 0 !important;
-  font-size: var(--translator-size) !important;
-  font-weight: 400 !important;
-  line-height: 1.8 !important;
-  letter-spacing: 0 !important;
-  color: var(--vp-c-text-2) !important;
-  -webkit-text-fill-color: var(--vp-c-text-2) !important;
-}
-
-@media (max-width: 640px) {
-  .jy-page {
-    --bo-body-size: 15px;
-    --zh-body-size: 17px;
-    --bo-title-size: 18px;
-    --zh-title-size: 22px;
-    --top-author-size: 15px;
-    --translator-size: 14px;
-    padding: 22px 20px 40px;
-  }
-
-  .jy-page > .m-head-bo {
-    margin-top: 28px !important;
-  }
-}
-</style>
