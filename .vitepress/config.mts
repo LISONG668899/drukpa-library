@@ -71,6 +71,7 @@ export default withPwa(defineConfig({
     ['meta', { name: 'apple-mobile-web-app-capable', content: 'yes' }],
     ['meta', { name: 'apple-mobile-web-app-status-bar-style', content: 'default' }],
     ['meta', { name: 'apple-mobile-web-app-title', content: APP_NAME }],
+    ['script', {}, "(function(){var L=[];function f(k,a){L.push(k+': '+[].map.call(a,function(x){return x&&x.stack?x.stack:x&&x.outerHTML?x.outerHTML.slice(0,200):String(x)}).join(' '))}['error','warn'].forEach(function(k){var o=console[k];console[k]=function(){f(k,arguments);o.apply(console,arguments)}});addEventListener('error',function(e){f('EV',[e.message||'',e.target&&(e.target.src||e.target.href)||'',e.error])},true);addEventListener('unhandledrejection',function(e){f('REJ',[e.reason])});setInterval(function(){var d=document.getElementById('dbgx');if(!d){d=document.createElement('pre');d.id='dbgx';d.setAttribute('role','log');document.body.appendChild(d)}d.textContent='DBG '+L.length+' '+L.join(' || ').slice(0,3000)},400)})()"],
     // 读者选过的字号：页面显示之前就设好，免得先小后大跳一下（按钮在 theme/ReadTools.vue）
     ['script', {}, "try{var s=+localStorage.getItem('dk-read-scale');if(s>0)document.documentElement.style.setProperty('--dk-scale',s)}catch(e){}"]
   ],
