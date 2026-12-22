@@ -3,6 +3,7 @@
    ============================================================ */
 .dk-leaf { display: block; user-select: none; -webkit-user-select: none; -webkit-user-drag: none; pointer-events: none; }
 html.dark .dk-leaf.is-line { filter: brightness(1.7) saturate(.8); }
+html.dark .dk-leaf:not(.is-line) { filter: brightness(1.35); }
 
 /* —— 右下角：最下字号，其上书签；“返回顶部”往下滚过一屏才出现，排在它们上面，出现时别的按钮不移位 —— */
 .dk-tools {
