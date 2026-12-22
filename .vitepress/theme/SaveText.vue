@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // “收藏”按钮和“我的收藏”入口。标志与白莲花相同（RIBBON）。
-//   part="nav"     电脑：顶栏右侧，简繁按钮左边，“收藏”入口
+//   part="nav"     电脑：顶栏右侧，简繁按钮左边，“我的收藏”入口
 //   part="screen"  手机：右上角菜单里的“我的收藏”
 //   part="page"    文章页：“收藏”按钮（手机、平板在“目录 / 搜索”那一栏的右端；电脑在右上角，跟着文章不动）
 //                  主页、目录页：同一位置是“我的收藏”入口
@@ -33,8 +33,8 @@ const toggle = () => toggleSaved(path.value, texts[path.value]?.[1] || '')
 </script>
 
 <template>
-  <a v-if="part === 'nav'" class="dk-shelf-nav" :class="{ on: onSavedPage }" :href="withBase('/saved/')" title="我的收藏">
-    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path :d="RIBBON" /></svg><span>收藏</span>
+  <a v-if="part === 'nav'" class="dk-shelf-nav" :class="{ on: onSavedPage }" :href="withBase('/saved/')">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path :d="RIBBON" /></svg><span>我的收藏</span>
   </a>
   <a v-else-if="part === 'screen'" class="dk-shelf-screen" :href="withBase('/saved/')">
     <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path :d="RIBBON" /></svg><span>我的收藏</span>
