@@ -1,0 +1,25 @@
+/* ============================================================
+   板块目录页 —— 十个板块共用这一份
+   外层：<div class="cat-page 板块名-mod">；卡片：<a class="cat-card">，
+   里面依次是 cat-tib-sm 藏文名、cat-title 汉文名、cat-sub 作者（可省）。
+   某个板块以后想单独调整，在文件末尾写“.板块名-mod.cat-page …{…}”，不影响其它板块。
+   ============================================================ */
+.cat-page{max-width:720px;margin:0 auto;padding:48px 24px 56px}
+.cat-page .cat-tib{text-align:center;font-family:"Noto Serif Tibetan Web",var(--vp-font-family-base),serif;font-size:18px;line-height:1.5;color:var(--vp-c-text-2);margin:0 0 6px}
+.cat-page .cat-h1{text-align:center;border:0;font-size:28px;line-height:1.4;font-weight:700;margin:0 0 32px;padding:0}
+.cat-page .cat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cat-page .cat-card{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px 14px;border:1px solid var(--vp-c-divider);border-radius:12px;background:var(--vp-c-bg-soft);text-decoration:none;transition:border-color .2s,transform .2s}
+.cat-page .cat-card:hover{border-color:#b06a43;transform:translateY(-2px)}
+.cat-page .cat-tib-sm{display:block;font-family:"Noto Serif Tibetan Web",var(--vp-font-family-base),serif;font-size:12px;font-weight:400;color:var(--vp-c-text-2);line-height:1.5;margin-bottom:4px;text-wrap:balance}
+.cat-page .cat-title{font-size:18px;font-weight:600;color:var(--vp-c-text-1);line-height:1.45;text-wrap:balance}
+.cat-page .cat-card:hover .cat-title{color:#b06a43}
+.cat-page .cat-sub{font-size:13px;color:var(--vp-c-text-2);line-height:1.5;margin-top:6px}
+@media (max-width:640px){
+  .cat-page{padding:24px 16px 40px}
+  .cat-page .cat-tib{font-size:16px}
+  .cat-page .cat-h1{font-size:23px;margin-bottom:24px}
+  .cat-page .cat-grid{gap:12px}
+  .cat-page .cat-card{padding:18px 8px}
+  .cat-page .cat-tib-sm{font-size:11px}
+  .cat-page .cat-title{font-size:16px}
+}

@@ -1,3 +1,5 @@
+@import "./article.css";
+@import "./catalog.css";
 /* 悬浮回主页按钮 */
 /* 左下角“返回”、右下角“返回顶部”：半透明圆按钮，随浅色/深色模式 */
 .dk-float {

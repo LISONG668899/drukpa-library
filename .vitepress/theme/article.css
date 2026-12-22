@@ -1,0 +1,134 @@
+/* ============================================================
+   全站文章排版（藏汉对照）—— 所有板块的文章共用这一份
+   ------------------------------------------------------------
+   文章外层：<div class="dk-art 板块名-mod"> … </div>，中间不留空行。
+   某个板块以后想单独调整，在文件末尾写“.板块名-mod.dk-art p.xx{…}”即可，不影响其它板块。
+   文章页里不要再写 <style>（会串到别的页面上去）。
+
+   标题区   tb 藏文标题   h1 汉文标题   sub 副标题（与标题同大）
+            一页里另起一篇时，第二篇的汉文标题用 h2，样子与 h1 相同
+            ab 藏文作者   au 汉文作者
+   段落     pb 藏文段落   pz 汉文段落     首行缩进两字，两端对齐
+   偈颂     vb 藏文偈颂   vz 汉文偈颂     居中，一行两句；每句包一个 <span>（藏文），
+                                          手机上一句一行，电脑上两句一行
+            汉文行末是句号的加 e（表示一颂讲完，后面空得大一些）
+   小标题   sb 藏文小标题 sz 汉文小标题   居中加粗
+   科判     kp            左起缩进加粗；k1 k2 k3 … 对应甲乙丙 …，级别越高上方越空
+   提示语   rb 藏文       rz 汉文         念三遍、如此皈依 …… 灰色小字，跟着上文
+   咒语     mt 藏文       mz 汉文         居中
+   署名     signb 藏文    sign 汉文       居中灰色小字，不加句号
+   注释     nh 注释标题   ni 注释条目
+   插图     <img class="title-img">
+   顺序：先藏文、后对应的汉文；科判放在它的藏文段落之后。
+   ============================================================ */
+.dk-art{max-width:720px;margin:0 auto;padding:48px 24px 56px;color:var(--vp-c-text-1);font-family:var(--vp-font-family-base),"Noto Serif Tibetan Web",serif}
+.dk-art p,.dk-art h1,.dk-art h2{margin:0;padding:0;border:0;letter-spacing:normal;font-family:inherit;overflow-wrap:break-word}
+.dk-art .tb,.dk-art .ab,.dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .rb,.dk-art .mt,.dk-art .signb{font-family:"Noto Serif Tibetan Web",var(--vp-font-family-base),serif}
+
+/* —— 标题区：标题 → 作者 → 正文，距离全站一致 —— */
+.dk-art .tb,.dk-art h1,.dk-art h2,.dk-art .sub,.dk-art .ab,.dk-art .au{text-align:center;text-wrap:balance}
+.dk-art .tb{font-size:20px;line-height:1.7}
+.dk-art h1,.dk-art h2,.dk-art .sub{font-size:26px;font-weight:700;line-height:1.45;color:inherit}
+.dk-art .tb + :is(h1,h2,.sub){margin-top:6px}
+.dk-art .ab{font-size:14px;line-height:1.7;color:var(--vp-c-text-2);margin-top:10px}
+.dk-art .au{font-size:16px;line-height:1.7;color:var(--vp-c-text-2);margin-top:10px}
+.dk-art .ab + .ab,.dk-art .ab + .au,.dk-art .au + .au{margin-top:0}
+.dk-art .au + .tb{margin-top:20px}
+.dk-art :is(h1,h2,.sub,.tb,.ab,.au,.title-img) + :is(.pb,.pz,.vb,.vz,.kp,.sb,.sz,.rb,.rz,.mt,.mz){margin-top:36px}
+/* 同一页里另起一篇：标题上方空得大，像翻开新的一篇 */
+.dk-art :is(.pb,.pz,.vb,.vz,.rz,.rb,.mz,.mt,.sign,.signb,.ni) + :is(.tb,h2){margin-top:76px}
+.dk-art .title-img{display:block;width:60%;max-width:220px;height:auto;margin:24px auto 0}
+
+.dk-art .mark{display:block;width:56px;height:56px;margin:22px auto 0}
+.dk-art .logo{display:block;width:120px;height:auto;margin:0 auto}
+.dk-art .mark + p{margin-top:22px}
+.dk-art .logo + p{margin-top:32px}
+
+/* —— 段落 —— */
+.dk-art .pb{font-size:16px;line-height:1.95;text-align:left;text-indent:2em;text-wrap:pretty}
+.dk-art .pz{font-size:18px;line-height:1.95;text-align:justify;text-indent:2em}
+.dk-art .pb + .pb{margin-top:10px}
+.dk-art .pb + .pz{margin-top:8px}
+.dk-art .pz + .pz{margin-top:12px}
+.dk-art .pz + .pb{margin-top:28px}
+.dk-art .pz.c{text-indent:0;margin-top:0}
+
+/* —— 偈颂 —— */
+.dk-art .vb{font-size:16px;line-height:1.85;text-align:center;text-wrap:balance}
+.dk-art .vz{font-size:18px;line-height:1.85;text-align:center;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.dk-art .vb span{display:inline-block;max-width:100%}
+.dk-art .sign,.dk-art .rz{word-break:keep-all;overflow-wrap:anywhere}
+.dk-art p.w{word-break:normal;overflow-wrap:break-word}   /* 有一句长过手机一行的，照平常换行 */
+.dk-art .vb + .vz{margin-top:6px}
+.dk-art .vz + .vb{margin-top:16px}
+.dk-art .vz.e + .vb{margin-top:32px}
+
+/* 偈颂与段落相接：前后都留开，一眼看得出是两种文体 */
+.dk-art :is(.pz,.pb,.sign) + :is(.vb,.vz){margin-top:26px}
+.dk-art :is(.vz,.vb) + .pb{margin-top:30px}
+.dk-art .vz + .pz{margin-top:24px}
+.dk-art .vb + .pz{margin-top:14px}
+.dk-art .pb + .vz{margin-top:14px}
+
+/* —— 小标题、科判 —— */
+.dk-art .sb{font-size:16px;font-weight:700;line-height:1.8;text-align:center;text-wrap:balance}
+.dk-art .sz{font-size:18px;font-weight:700;line-height:1.7;text-align:center;text-wrap:balance}
+.dk-art p + .sb,.dk-art p + .sz{margin-top:40px}
+.dk-art .sb + .sb,.dk-art .sz + .sz{margin-top:0}
+.dk-art .sb + .sz{margin-top:2px}
+.dk-art :is(.pb,.vb) + .sz{margin-top:16px}
+.dk-art :is(.sb,.sz) + :is(.pb,.pz,.vb,.vz,.mt,.mz,.rb,.rz){margin-top:14px}
+.dk-art .kp{font-size:18px;font-weight:700;line-height:1.8;text-align:left;text-indent:2em}
+.dk-art p + .kp{margin-top:28px}
+.dk-art .pz + .kp.k1,.dk-art :is(.vz,.rz) + .kp.k1{margin-top:44px}
+.dk-art .pz + .kp.k2,.dk-art :is(.vz,.rz) + .kp.k2{margin-top:36px}
+.dk-art .kp + .kp{margin-top:6px}
+.dk-art :is(.pb,.vb,.mt,.rb) + .kp{margin-top:14px}
+.dk-art .kp + :is(.pz,.vz,.mt,.mz,.rz){margin-top:8px}
+.dk-art .kp + :is(.pb,.vb){margin-top:14px}
+
+/* —— 提示语、咒语 —— */
+.dk-art .rb{font-size:14px;line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
+.dk-art .rz{font-size:15px;line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
+.dk-art p + :is(.rb,.rz){margin-top:4px}
+.dk-art .rb + :is(.vz,.rz,.pz){margin-top:8px}
+.dk-art .rz + :is(.vz,.pz){margin-top:16px}
+.dk-art .mt{font-size:16px;line-height:1.95;text-align:center;text-wrap:balance}
+.dk-art .mz{font-size:18px;line-height:1.85;text-align:center;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}
+.dk-art :is(.mt,.mz,.rb,.rz) + :is(.mt,.pb,.vb){margin-top:28px}
+.dk-art .mt + .mt,.dk-art .mz + .mz,.dk-art .rb + .mt{margin-top:4px}
+.dk-art .mt + .pb,.dk-art .rb + .pb{margin-top:10px}
+.dk-art .mt + .vb,.dk-art .rb + .vb{margin-top:14px}
+.dk-art :is(.pb,.vb) + .mt{margin-top:14px}
+.dk-art :is(.pz,.vz) + .mt{margin-top:28px}
+.dk-art :is(.mt,.rb,.pb,.vb) + .mz{margin-top:8px}
+.dk-art :is(.pz,.vz,.rz) + .mz{margin-top:16px}
+.dk-art .mt + :is(.pz,.vz){margin-top:8px}
+.dk-art .mz + :is(.pz,.vz){margin-top:16px}
+.dk-art :is(.mt,.mz) + :is(.rb,.rz){margin-top:4px}
+
+/* —— 署名、注释 —— */
+.dk-art .sign,.dk-art .signb{font-size:14px;line-height:1.8;color:var(--vp-c-text-2);text-align:center;text-wrap:balance}
+.dk-art p + .sign,.dk-art p + .signb{margin-top:32px}
+.dk-art .signb + .pz,.dk-art .signb + .rz{margin-top:4px}
+.dk-art :is(.sign,.signb) + :is(.pb,.vb){margin-top:48px}
+.dk-art .sign + .sign,.dk-art .signb + .sign,.dk-art .signb + .signb{margin-top:0}
+.dk-art .sign span{white-space:nowrap}   /* 译师名字不从中间断开 */
+.dk-art .nh{font-size:15px;font-weight:700;line-height:1.8;margin-top:32px}
+.dk-art .ni{font-size:15px;line-height:1.8;color:var(--vp-c-text-2);margin-top:4px;text-align:justify}
+.dk-art .nh + .ni{margin-top:8px}
+
+/* —— 手机 —— */
+@media (max-width:640px){
+  .dk-art .vb span{display:block}   /* 手机上藏文偈颂一律一句一行，避免有的行一句、有的行两句 */
+  .dk-art{padding:24px 18px 44px}
+  .dk-art .tb{font-size:18px}
+  .dk-art h1,.dk-art h2,.dk-art .sub{font-size:22px}
+  .dk-art .ab{font-size:13px}
+  .dk-art .au{font-size:15px}
+  .dk-art .pb,.dk-art .vb,.dk-art .sb,.dk-art .mt{font-size:15px}
+  .dk-art .pz,.dk-art .vz,.dk-art .sz,.dk-art .kp,.dk-art .mz{font-size:17px}
+  .dk-art .rb{font-size:13px}
+  .dk-art .rz{font-size:14px}
+  .dk-art .title-img{max-width:160px}
+}
