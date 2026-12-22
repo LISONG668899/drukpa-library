@@ -89,6 +89,7 @@ function toMark() {
     if (userMoved || !el.isConnected) return
     const d = el.getBoundingClientRect().top - middle()
     if (Math.abs(d) > 2) window.scrollTo({ top: Math.max(0, window.scrollY + d), behavior: 'instant' as ScrollBehavior })
+    lastY = window.scrollY                          // 这不是读者在往下读，按钮不变淡
   }
   go()
   requestAnimationFrame(() => requestAnimationFrame(go))
@@ -168,6 +169,7 @@ function onScroll() {
   else return
   lastY = y
 }
+watch([menu, sizeOpen], ([m, s]) => { if (m || s) document.documentElement.classList.remove('dk-quiet') })
 function onDoc(e: Event) {
   if ((e.target as HTMLElement)?.closest?.('.dk-tools')) return
   menu.value = sizeOpen.value = false
