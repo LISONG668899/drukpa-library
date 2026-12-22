@@ -52,8 +52,6 @@ title: 首页
 </div>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Tibetan:wght@400;500&display=swap');
-
 .dz-home {
   max-width: 760px;
   margin: 0 auto;
@@ -61,7 +59,7 @@ title: 首页
 }
 .dz-zang {
   text-align: center;
-  font-family: 'Noto Serif Tibetan', 'Microsoft Himalaya', 'Kailasa', 'Jomolhari', serif;
+  font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base), serif;
   font-size: 16px;
   line-height: 1.45;
   color: var(--vp-c-text-1);
@@ -99,7 +97,7 @@ title: 首页
 }
 .dz-card-tib {
   display: block;
-  font-family: 'Noto Serif Tibetan', 'Microsoft Himalaya', 'Kailasa', 'Jomolhari', serif;
+  font-family: "Noto Serif Tibetan Web", var(--vp-font-family-base), serif;
   font-size: 13px;
   font-weight: 400;
   color: var(--vp-c-text-2);
